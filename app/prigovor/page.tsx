@@ -36,8 +36,8 @@ const processSteps = [
     icon: PackageSearch,
   },
   {
-    title: "Povrat sredstava",
-    description: "Nakon primitka robe vraćamo iznos uplaćen za robu.",
+    title: "Rješenje prigovora",
+    description: "Obavještavamo vas o rješenju i daljnjim koracima.",
     icon: RotateCcw,
   },
 ] as const;
@@ -47,7 +47,7 @@ const checklistItems = [
   "E-mail adresu",
   "Broj i datum narudžbe",
   "Naziv proizvoda",
-  "Razlog povrata ili reklamacije",
+  "Opis nedostatka ili razlog prigovora",
   "Količinu proizvoda",
 ] as const;
 
@@ -108,7 +108,7 @@ function ComplaintHero() {
               </p>
               <div className="mt-4 space-y-3 text-sm leading-7 text-[#F0EBD8]/76">
                 <p>Prigovor šaljete pisanim putem na službeni email.</p>
-                <p>Povrat robe moguć je najduže u roku 8 dana od primitka.</p>
+                <p>Za potrošačke kupnje putem webshopa u pravilu vrijedi rok od 14 dana za jednostrani raskid.</p>
                 <p>Podrška je dostupna i telefonski za dodatna pojašnjenja.</p>
               </div>
             </div>
@@ -172,12 +172,31 @@ function ReturnPolicyPanel() {
             <div className="max-w-3xl">
               <p className="section-eyebrow">Povrat robe</p>
               <h2 className="theme-heading mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-                Rok za povrat robe
+                Jednostrani raskid online kupnje
               </h2>
               <p className="theme-body mt-5 text-base leading-8 sm:text-lg">
-                Povrat robe se vrši najduže u roku 8 dana od primitka robe.
-                Nakon našeg primitka robe i evidencije greške vraćamo iznos
-                uplaćen za robu.
+                Potrošač koji kupi robu putem webshopa u pravilu može, bez
+                navođenja razloga, izjaviti jednostrani raskid u roku od 14 dana
+                od primitka robe. Adresa za povrat je Lokvanjski sokak 6,
+                32000 Vukovar.
+              </p>
+              <p className="theme-body mt-4 text-base leading-8">
+                Potrošač snosi samo izravne troškove povrata ako je o tome
+                obaviješten prije kupnje i ako ih trgovac nije preuzeo. To ne
+                vrijedi za opravdanu reklamaciju zbog nedostatka ili pogrešne
+                isporuke: potrebne troškove preuzimanja ili povrata tada snosi
+                trgovac.
+              </p>
+              <p className="theme-body mt-4 text-base leading-8">
+                Otvorite{" "}
+                <a className="underline underline-offset-2" href="https://www.zivic-elektro.shop/withdrawal">
+                  Raskid ugovora
+                </a>{" "}
+                ili pročitajte{" "}
+                <a className="underline underline-offset-2" href="https://www.zivic-elektro.shop/terms">
+                  uvjete kupnje na webshopu
+                </a>
+                .
               </p>
             </div>
 
@@ -189,10 +208,10 @@ function ReturnPolicyPanel() {
                 Važna informacija
               </p>
               <p className="mt-3 text-3xl font-semibold tracking-tight text-[#F0EBD8]">
-                8 dana
+                14 dana
               </p>
               <p className="mt-2 text-sm leading-7 text-[#F0EBD8]/72">
-                Rok se računa od trenutka primitka robe.
+                Rok za izjavu o jednostranom raskidu računa se od primitka robe i nije rok za reklamaciju.
               </p>
             </div>
           </div>
